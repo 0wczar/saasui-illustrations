@@ -21,3 +21,6 @@ tomasz.owczarczyk@gmail.com
 # Licence
 
 [CC BY-SA 4.0](LICENSE.md)
+## Contributors
+
+- @h3n1x0s
